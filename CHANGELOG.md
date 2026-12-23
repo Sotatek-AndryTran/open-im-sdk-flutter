@@ -1,3 +1,9 @@
+## Unreleased
+
+- iOS: support Swift Package Manager alongside CocoaPods. Swift Package Manager needs Flutter 3.41 or later.
+- iOS: update OpenIMSDKCore to 3.8.3-hotfix.15. Android and the Dart API stay on 3.8.3+hotfix.12.
+- iOS: `onRecvNewMessage` is now also called while the app is in the background, in addition to `onRecvOfflineNewMessage`.
+
 ## 3.8.3+hotfix.12
 
 - [Bug fixes and performance enhancements.](https://github.com/openimsdk/openim-sdk-core/releases/tag/v3.8.3-patch.12)

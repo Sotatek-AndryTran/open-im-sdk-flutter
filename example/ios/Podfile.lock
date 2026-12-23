@@ -2,8 +2,8 @@ PODS:
   - Flutter (1.0.0)
   - flutter_openim_sdk (0.0.1):
     - Flutter
-    - OpenIMSDKCore (= 3.8.3-hotfix.12)
-  - OpenIMSDKCore (3.8.3-hotfix.12)
+    - OpenIMSDKCore (= 3.8.3-hotfix.15)
+  - OpenIMSDKCore (3.8.3-hotfix.15)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
@@ -21,8 +21,8 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
-  flutter_openim_sdk: bb2a5af4aeda4b44362ca6c223c1515e2fee795d
-  OpenIMSDKCore: 02383b2a3f989a1fff29ad5f83c1dac1ee5bfb36
+  flutter_openim_sdk: 920c5b60735923beecb4f36faf0ac8aab0e56636
+  OpenIMSDKCore: dfd50302d7a89eee148a4873f60bc26569e98008
 
 PODFILE CHECKSUM: 7be2f5f74864d463a8ad433546ed1de7e0f29aef
 

@@ -1,5 +1,7 @@
+import Flutter
 import Foundation
 import OpenIMCore
+import UIKit
 
 public class IMMananger: BaseServiceManager {
     
